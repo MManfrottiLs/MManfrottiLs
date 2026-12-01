@@ -10,7 +10,7 @@
 
 <br>
 
-**💻 Estagiário de TI | 🚀 Construindo meu futuro na tecnologia**
+**💻 Estudante de TI | 🚀 Construindo meu futuro na tecnologia**
 
 <br>
 
@@ -68,41 +68,20 @@ Atualmente, estou explorando o universo do **desenvolvimento web e mobile**, apr
 
 </div>
 
----
-
-## 🚀 Projetos
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/PROJECT-01-00D4C7?style=flat-square&labelColor=0D1117" />
-
-### Kosmos
-
-Projeto pessoal em desenvolvimento.
-
-**Descrição:** Adicione aqui o objetivo e as funcionalidades do projeto.
-
-<a href="https://github.com/SEU_USUARIO/Kosmos">
-  <img src="https://img.shields.io/badge/VER%20PROJETO-0D1117?style=for-the-badge&logo=github&logoColor=00D4C7" />
-</a>
-
-</div>
-
----
 
 ## 📫 Conecte-se comigo
 
 <div align="center">
 
-<a href="https://github.com/SEU_USUARIO">
+<a href="https://github.com/MManfrottiLs">
 <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=00D4C7" />
 </a>
 
-<a href="https://www.linkedin.com/in/SEU_LINKEDIN/">
+<a href="https://www.linkedin.com/in/matheus-manfrotti-lucente-silva-5933aa453/">
 <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00D4C7" />
 </a>
 
-<a href="mailto:SEU_EMAIL">
+<a href="mailto:matheus.manfrottils@gmail.com">
 <img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=00D4C7" />
 </a>
 
@@ -114,7 +93,7 @@ Projeto pessoal em desenvolvimento.
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=90&section=footer&text=END_OF_LINE&fontSize=20&fontColor=00D4C7&fontAlignY=55" width="100%" />
 
-<sub>Desenvolvido por Matheus • 2026</sub>
+<sub>Desenvolvido por Matheus Manfrotti • 2026</sub>
 
 </div>
 
