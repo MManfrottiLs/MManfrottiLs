@@ -1,7 +1,7 @@
 <!-- HEADER -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:171717,100:303030&height=220&section=header&text=MLS.DEV&fontSize=68&fontColor=FFFFFF&fontAlignY=38&desc=%3C%20CODE%20%2F%2F%20CREATE%20%2F%2F%20EVOLVE%20%3E&descSize=14&descColor=BBBBBB&descAlignY=58&animation=fadeIn&fontFamily=Share%20Tech%20Mono" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:303030&height=220&section=header&text=MLS.DEV&fontSize=65&fontColor=FFFFFF&fontAlignY=38" />
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2800&pause=1000&color=FFFFFF&center=true&vCenter=true&width=650&height=55&lines=%3E+Transformando+ideias+em+c%C3%B3digo;%3E+Explorando+novas+tecnologias;%3E+Desenvolvimento+web+e+mobile;%3E+Aprendendo.+Criando.+Evoluindo.;%3E+Construindo+meu+pr%C3%B3prio+Kosmos." alt="Texto animado" />
 
@@ -88,9 +88,9 @@ Projeto em desenvolvimento, onde coloco meus conhecimentos em prática e exploro
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=MManfrottiLs&show_icons=true&theme=dark&hide_border=true&bg_color=0D1117&title_color=FFFFFF&icon_color=FFFFFF&text_color=BDBDBD" />
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=MManfrottiLs&show_icons=true&theme=dark&hide_border=true&bg_color=0D1117&title_color=FFFFFF&icon_color=FFFFFF&text_color=BDBDBD" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MManfrottiLs&layout=compact&theme=dark&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=BDBDBD" />
+<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=MManfrottiLs&layout=compact&theme=dark&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=BDBDBD" />
 
 </div>
 
@@ -121,7 +121,7 @@ Projeto em desenvolvimento, onde coloco meus conhecimentos em prática e exploro
 <!-- FOOTER -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:303030,50:171717,100:050505&height=120&section=footer&text=%3E%20END_OF_LINE&fontSize=25&fontColor=FFFFFF&fontAlignY=65&animation=fadeIn&fontFamily=Share%20Tech%20Mono" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:303030,100:000000&height=110&section=footer" />
 
 <sub>Matheus Manfrotti • 2026</sub>
 
