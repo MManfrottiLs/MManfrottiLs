@@ -1,22 +1,7 @@
-<!-- ===================================== -->
-<!--               HEADER                  -->
-<!-- ===================================== -->
-
+<!-- HEADER -->
 <div align="center">
 
-<br>
-
-<h1>
-  <samp> &lt; MLS.DEV /&gt; </samp>
-</h1>
-
-<p>
-  <samp> ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ </samp>
-</p>
-
-<p>
-  <samp> SOFTWARE • TECHNOLOGY • DEVELOPMENT </samp>
-</p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:292929,100:000000&height=210&section=header&text=MLS.DEV&fontSize=60&fontColor=FFFFFF&fontAlignY=38&desc=%3C%20CODE%20%2F%3E%20%E2%80%A2%20CREATE%20%E2%80%A2%20EVOLVE&descSize=15&descColor=CCCCCC&descAlignY=60&animation=twinkling" />
 
 <br>
 
@@ -32,7 +17,7 @@
 
 <br>
 
-<img src="https://img.shields.io/badge/%3E_ STATUS-ONLINE-FFFFFF?style=flat-square&labelColor=171717&color=FFFFFF" />
+<img src="https://img.shields.io/badge/%3E_STATUS-ONLINE-FFFFFF?style=flat-square&labelColor=171717&color=FFFFFF" />
 
 <br><br>
 
@@ -149,13 +134,9 @@ Projeto em desenvolvimento, onde coloco meus conhecimentos em prática e exploro
 
 <div align="center">
 
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:292929,100:000000&height=110&section=footer&animation=twinkling" />
+
 <br>
-
-<samp>
-  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-</samp>
-
-<br><br>
 
 <samp>END_OF_LINE</samp>
 
