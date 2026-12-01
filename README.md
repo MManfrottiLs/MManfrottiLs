@@ -2,11 +2,11 @@
 <!-- HEADER PERSONALIZADO -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=100B1F&height=190&section=header&text=MATHEUS.DEV&fontSize=58&fontColor=C084FC&fontAlignY=42&desc=CODE%20%7C%20CREATE%20%7C%20EVOLVE&descSize=14&descColor=E9D5FF&animation=twinkling" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=100B1F&height=190&section=header&text=MLS.DEV&fontSize=64&fontColor=C084FC&fontAlignY=42&fontFamily=Orbitron&desc=CODE%20%7C%20CREATE%20%7C%20EVOLVE&descSize=14&descColor=E9D5FF&animation=twinkling" />
 
 <br>
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=500&size=16&duration=2800&pause=900&color=C084FC&center=true&vCenter=true&width=650&height=55&lines=%3E+Inicializando+Matheus.dev...;%3E+Transformando+ideias+em+c%C3%B3digo;%3E+Explorando+o+universo+da+programa%C3%A7%C3%A3o;%3E+HTML+%7C+CSS+%7C+JavaScript+%7C+React+Native;%3E+Construindo+meu+pr%C3%B3prio+Kosmos." alt="Terminal animado" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1000&color=C084FC&center=true&vCenter=true&width=650&height=55&lines=%3E+Transformando+ideias+em+c%C3%B3digo;%3E+Explorando+o+universo+da+programa%C3%A7%C3%A3o;%3E+Desenvolvimento+web+e+mobile;%3E+HTML+%7C+CSS+%7C+JavaScript+%7C+React+Native;%3E+Construindo+meu+pr%C3%B3prio+Kosmos." alt="Terminal animado" />
 
 <br>
 
