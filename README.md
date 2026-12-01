@@ -1,17 +1,7 @@
 <!-- HEADER -->
 <div align="center">
 
-<br>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=38&duration=2500&pause=1000&color=FFFFFF&center=true&vCenter=true&width=600&height=65&lines=%3C+MLS.DEV+%2F%3E" alt="MLS.DEV" />
-
-<p>
-  <samp>━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</samp>
-</p>
-
-<p>
-  <code>SOFTWARE</code> &nbsp;•&nbsp; <code>TECHNOLOGY</code> &nbsp;•&nbsp; <code>DEVELOPMENT</code>
-</p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:292929,100:000000&height=200&section=header&text=MLS.DEV&fontSize=60&fontColor=FFFFFF&fontAlignY=38&desc=%3C%20CODE%20%2F%3E%20%E2%80%A2%20CREATE%20%E2%80%A2%20EVOLVE&descSize=15&descColor=CCCCCC&descAlignY=60&animation=fadeIn" />
 
 <br>
 
@@ -19,11 +9,9 @@
 
 <br><br>
 
-<code>Estudante de TI</code>
-&nbsp; • &nbsp;
-<code>Developer in progress</code>
+**`Estudante de TI`** &nbsp; • &nbsp; **`Developer in progress`**
 
-<br><br>
+<br>
 
 <img src="https://img.shields.io/badge/STATUS-ONLINE-FFFFFF?style=flat-square&labelColor=171717" />
 
@@ -140,11 +128,12 @@ Projeto em desenvolvimento, onde coloco meus conhecimentos em prática e exploro
 
 ---
 
+<!-- FOOTER -->
 <div align="center">
 
-<samp>━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</samp>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:292929,100:000000&height=110&section=footer" />
 
-<br><br>
+<br>
 
 <samp>END_OF_LINE</samp>
 
