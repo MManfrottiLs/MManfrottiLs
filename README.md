@@ -2,11 +2,11 @@
 <!-- HEADER PERSONALIZADO -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=100B1F&height=190&section=header&text=MLS.DEV&fontSize=64&fontColor=C084FC&fontAlignY=42&fontFamily=Orbitron&desc=CODE%20%7C%20CREATE%20%7C%20EVOLVE&descSize=14&descColor=E9D5FF&animation=twinkling" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=transparent&color=100B1F&height=210&section=header&text=MLS.DEV&fontSize=65&fontColor=C084FC&fontAlignY=42&fontAlign=50&fontFamily=Raleway&desc=%3C%20CODE%20%2F%3E%20%E2%80%A2%20CREATE%20%E2%80%A2%20EVOLVE&descSize=15&descColor=D8B4FE&descAlignY=72&animation=fadeIn" />
 
 <br>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1000&color=C084FC&center=true&vCenter=true&width=650&height=55&lines=%3E+Transformando+ideias+em+c%C3%B3digo;%3E+Explorando+o+universo+da+programa%C3%A7%C3%A3o;%3E+Desenvolvimento+web+e+mobile;%3E+HTML+%7C+CSS+%7C+JavaScript+%7C+React+Native;%3E+Construindo+meu+pr%C3%B3prio+Kosmos." alt="Terminal animado" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=C084FC&center=true&vCenter=true&width=650&height=55&lines=%3E+Transformando+ideias+em+c%C3%B3digo;%3E+Explorando+o+universo+da+programa%C3%A7%C3%A3o;%3E+Desenvolvimento+web+e+mobile;%3E+HTML+%7C+CSS+%7C+JavaScript+%7C+React+Native;%3E+Construindo+meu+pr%C3%B3prio+Kosmos." alt="Terminal animado" />
 
 <br>
 
@@ -15,6 +15,10 @@
 <br>
 
 <img src="https://img.shields.io/badge/STATUS-EM%20DESENVOLVIMENTO-A855F7?style=flat-square&labelColor=100B1F" />
+
+<br><br>
+
+<img src="https://skillicons.dev/icons?i=github,vscode,html,css,js,react&theme=dark" />
 
 </div>
 
