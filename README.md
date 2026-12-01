@@ -2,11 +2,11 @@
 <!-- HEADER PERSONALIZADO -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=180&section=header&text=MATHEUS.DEV&fontSize=55&fontColor=00D4C7&fontAlignY=45&desc=Exploring%20the%20digital%20universe&descSize=15&descColor=8BDBD5&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=100B1F&height=190&section=header&text=MATHEUS.DEV&fontSize=58&fontColor=C084FC&fontAlignY=42&desc=CODE%20%7C%20CREATE%20%7C%20EVOLVE&descSize=14&descColor=E9D5FF&animation=twinkling" />
 
 <br>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=00D4C7&center=true&vCenter=true&width=650&height=55&lines=%3E+Inicializando+Matheus.dev...;%3E+Transformando+ideias+em+c%C3%B3digo;%3E+Explorando+o+universo+da+programa%C3%A7%C3%A3o;%3E+HTML+%7C+CSS+%7C+JavaScript+%7C+React+Native;%3E+Construindo+meu+pr%C3%B3prio+Kosmos." alt="Terminal animado" />
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=500&size=16&duration=2800&pause=900&color=C084FC&center=true&vCenter=true&width=650&height=55&lines=%3E+Inicializando+Matheus.dev...;%3E+Transformando+ideias+em+c%C3%B3digo;%3E+Explorando+o+universo+da+programa%C3%A7%C3%A3o;%3E+HTML+%7C+CSS+%7C+JavaScript+%7C+React+Native;%3E+Construindo+meu+pr%C3%B3prio+Kosmos." alt="Terminal animado" />
 
 <br>
 
@@ -14,7 +14,7 @@
 
 <br>
 
-<img src="https://img.shields.io/badge/STATUS-EM%20DESENVOLVIMENTO-00BFA6?style=flat-square&labelColor=0D1117" />
+<img src="https://img.shields.io/badge/STATUS-EM%20DESENVOLVIMENTO-A855F7?style=flat-square&labelColor=100B1F" />
 
 </div>
 
@@ -50,6 +50,7 @@ Atualmente, estou explorando o universo do **desenvolvimento web e mobile**, apr
 </p>
 
 **Outros conhecimentos**
+
 - Hardware e manutenção de computadores.
 - Sistemas e tecnologia da informação.
 
@@ -68,21 +69,38 @@ Atualmente, estou explorando o universo do **desenvolvimento web e mobile**, apr
 
 </div>
 
+---
+
+## 🚀 Projetos em destaque
+
+<div align="center">
+
+### 🌌 Kosmos
+
+Projeto em desenvolvimento, onde coloco meus conhecimentos em prática e exploro novas possibilidades na tecnologia.
+
+<a href="https://github.com/MManfrottiLs">
+<img src="https://img.shields.io/badge/EXPLORAR%20MEUS%20REPOSITÓRIOS-100B1F?style=for-the-badge&logo=github&logoColor=C084FC" />
+</a>
+
+</div>
+
+---
 
 ## 📫 Conecte-se comigo
 
 <div align="center">
 
 <a href="https://github.com/MManfrottiLs">
-<img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=00D4C7" />
+<img src="https://img.shields.io/badge/GitHub-100B1F?style=for-the-badge&logo=github&logoColor=C084FC" />
 </a>
 
 <a href="https://www.linkedin.com/in/matheus-manfrotti-lucente-silva-5933aa453/">
-<img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00D4C7" />
+<img src="https://img.shields.io/badge/LinkedIn-100B1F?style=for-the-badge&logo=linkedin&logoColor=C084FC" />
 </a>
 
 <a href="mailto:matheus.manfrottils@gmail.com">
-<img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=00D4C7" />
+<img src="https://img.shields.io/badge/Email-100B1F?style=for-the-badge&logo=gmail&logoColor=C084FC" />
 </a>
 
 </div>
@@ -91,9 +109,8 @@ Atualmente, estou explorando o universo do **desenvolvimento web e mobile**, apr
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=90&section=footer&text=END_OF_LINE&fontSize=20&fontColor=00D4C7&fontAlignY=55" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=100B1F&height=100&section=footer&text=END_OF_LINE&fontSize=23&fontColor=C084FC&fontAlignY=55&animation=fadeIn" width="100%" />
 
 <sub>Desenvolvido por Matheus Manfrotti • 2026</sub>
 
 </div>
-
