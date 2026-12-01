@@ -1,20 +1,13 @@
-<!-- ============================================ -->
-<!--                    HEADER                    -->
-<!-- ============================================ -->
-
+<!-- HEADER -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:000000,50:252525,100:000000&height=250&section=header&text=MLS.DEV&fontSize=76&fontColor=FFFFFF&fontFamily=Share%20Tech%20Mono&fontAlignY=38&desc=%3C%20SOFTWARE%20%2F%2F%20CODE%20%2F%2F%20INNOVATION%20%3E&descSize=16&descColor=BBBBBB&descAlignY=58&animation=twinkling&stroke=FFFFFF&strokeWidth=1" />
-
-<br>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:171717,100:303030&height=220&section=header&text=MLS.DEV&fontSize=68&fontColor=FFFFFF&fontAlignY=38&desc=%3C%20CODE%20%2F%2F%20CREATE%20%2F%2F%20EVOLVE%20%3E&descSize=14&descColor=BBBBBB&descAlignY=58&animation=fadeIn&fontFamily=Share%20Tech%20Mono" />
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2800&pause=1000&color=FFFFFF&center=true&vCenter=true&width=650&height=55&lines=%3E+Transformando+ideias+em+c%C3%B3digo;%3E+Explorando+novas+tecnologias;%3E+Desenvolvimento+web+e+mobile;%3E+Aprendendo.+Criando.+Evoluindo.;%3E+Construindo+meu+pr%C3%B3prio+Kosmos." alt="Texto animado" />
 
 <br><br>
 
-<code>Estudante de TI</code>
-&nbsp; • &nbsp;
-<code>Developer in progress</code>
+<code>Estudante de TI</code> • <code>Developer in progress</code>
 
 <br><br>
 
@@ -39,20 +32,20 @@ Gosto de aprender na prática, experimentar novas tecnologias e transformar idei
 **Linguagens**
 
 <p>
-<img src="https://skillicons.dev/icons?i=cs,java,python,html,css,js&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=cs,java,python,html,css,js&theme=dark" />
 </p>
 
 **Frameworks**
 
 <p>
-<img src="https://skillicons.dev/icons?i=react&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=react&theme=dark" />
 </p>
 
 **Banco de dados**
 
 <p>
-<img src="https://skillicons.dev/icons?i=mysql&theme=dark" />
-<img src="https://img.shields.io/badge/SQL_Server-333333?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
+  <img src="https://skillicons.dev/icons?i=mysql&theme=dark" />
+  <img src="https://img.shields.io/badge/SQL_Server-333333?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
 </p>
 
 **Outros conhecimentos**
@@ -64,16 +57,12 @@ Gosto de aprender na prática, experimentar novas tecnologias e transformar idei
 
 ## `03` // Currently learning
 
-<div align="center">
-
 | TECHNOLOGY | FOCUS |
 |:---:|:---|
 | `HTML5` | Estrutura web |
 | `CSS3` | Interfaces e estilização |
 | `JavaScript` | Lógica e interatividade |
 | `React Native` | Desenvolvimento mobile |
-
-</div>
 
 ---
 
@@ -88,7 +77,7 @@ Projeto em desenvolvimento, onde coloco meus conhecimentos em prática e exploro
 <br>
 
 <a href="https://github.com/MManfrottiLs">
-<img src="https://img.shields.io/badge/%3E_Explore_repositories-171717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/%3E_Explore_repositories-171717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 </div>
@@ -112,15 +101,13 @@ Projeto em desenvolvimento, onde coloco meus conhecimentos em prática e exploro
 <div align="center">
 
 <a href="https://github.com/MManfrottiLs">
-<img src="https://img.shields.io/badge/GitHub-171717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-171717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
-
 <a href="https://www.linkedin.com/in/matheus-manfrotti-lucente-silva-5933aa453/">
-<img src="https://img.shields.io/badge/LinkedIn-171717?style=for-the-badge&logo=linkedin&logoColor=white" />
+  <img src="https://img.shields.io/badge/LinkedIn-171717?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
-
 <a href="mailto:matheus.manfrottils@gmail.com">
-<img src="https://img.shields.io/badge/Email-171717?style=for-the-badge&logo=gmail&logoColor=white" />
+  <img src="https://img.shields.io/badge/Email-171717?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
 <br><br>
@@ -131,15 +118,10 @@ Projeto em desenvolvimento, onde coloco meus conhecimentos em prática e exploro
 
 ---
 
-<!-- ============================================ -->
-<!--                    FOOTER                    -->
-<!-- ============================================ -->
-
+<!-- FOOTER -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=shark&color=0:252525,50:111111,100:000000&height=150&section=footer&text=END_OF_LINE&fontSize=34&fontColor=FFFFFF&fontFamily=Share%20Tech%20Mono&fontAlignY=55&desc=SESSION%20CLOSED%20%2F%2F%20MLS.DEV&descSize=13&descColor=AAAAAA&descAlignY=78&animation=fadeIn" />
-
-<br>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:303030,50:171717,100:050505&height=120&section=footer&text=%3E%20END_OF_LINE&fontSize=25&fontColor=FFFFFF&fontAlignY=65&animation=fadeIn&fontFamily=Share%20Tech%20Mono" />
 
 <sub>Matheus Manfrotti • 2026</sub>
 
