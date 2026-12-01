@@ -1,8 +1,10 @@
-<!-- HEADER -->
+<!-- ============================================ -->
+<!--                    HEADER                    -->
+<!-- ============================================ -->
+
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=slice&color=0:000000,50:303030,100:000000&height=220&section=header&text=MLS.DEV&fontSize=65&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20%7C%20CODE%20%7C%20CREATION&descSize=15&descColor=CCCCCC&descAlignY=60&animation=twinkling" />
-
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:000000,50:252525,100:000000&height=250&section=header&text=MLS.DEV&fontSize=76&fontColor=FFFFFF&fontFamily=Share%20Tech%20Mono&fontAlignY=38&desc=%3C%20SOFTWARE%20%2F%2F%20CODE%20%2F%2F%20INNOVATION%20%3E&descSize=16&descColor=BBBBBB&descAlignY=58&animation=twinkling&stroke=FFFFFF&strokeWidth=1" />
 
 <br>
 
@@ -10,13 +12,13 @@
 
 <br><br>
 
-**`Estudante de TI`** &nbsp; • &nbsp; **`Developer in progress`**
-
-<br>
-
-<img src="https://img.shields.io/badge/STATUS-ONLINE-FFFFFF?style=flat-square&labelColor=171717" />
+<code>Estudante de TI</code>
+&nbsp; • &nbsp;
+<code>Developer in progress</code>
 
 <br><br>
+
+<img src="https://img.shields.io/badge/STATUS-ONLINE-FFFFFF?style=flat-square&labelColor=171717" />
 
 </div>
 
@@ -129,16 +131,15 @@ Projeto em desenvolvimento, onde coloco meus conhecimentos em prática e exploro
 
 ---
 
-<!-- FOOTER -->
+<!-- ============================================ -->
+<!--                    FOOTER                    -->
+<!-- ============================================ -->
+
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:292929,100:000000&height=110&section=footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=shark&color=0:252525,50:111111,100:000000&height=150&section=footer&text=END_OF_LINE&fontSize=34&fontColor=FFFFFF&fontFamily=Share%20Tech%20Mono&fontAlignY=55&desc=SESSION%20CLOSED%20%2F%2F%20MLS.DEV&descSize=13&descColor=AAAAAA&descAlignY=78&animation=fadeIn" />
 
 <br>
-
-<samp>END_OF_LINE</samp>
-
-<br><br>
 
 <sub>Matheus Manfrotti • 2026</sub>
 
