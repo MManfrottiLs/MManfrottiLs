@@ -1,7 +1,8 @@
 <!-- HEADER -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:000000,50:292929,100:000000&height=230&section=header&text=MLS.DEV&fontSize=65&fontColor=FFFFFF&fontAlignY=38&desc=%3C%20CODE%20%2F%3E%20%E2%80%A2%20CREATE%20%E2%80%A2%20INNOVATE&descSize=16&descColor=CCCCCC&descAlignY=60&animation=twinkling" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=slice&color=0:000000,50:303030,100:000000&height=220&section=header&text=MLS.DEV&fontSize=65&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20%7C%20CODE%20%7C%20CREATION&descSize=15&descColor=CCCCCC&descAlignY=60&animation=twinkling" />
+
 
 <br>
 
