@@ -1,13 +1,17 @@
 <!-- HEADER -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,100:92FE9D&height=200&section=header&text=MATHEUS.DEV&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Desenvolvedor%20em%20forma%C3%A7%C3%A3o&descAlignY=58&descSize=18&animation=fadeIn" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=00C9FF&center=true&vCenter=true&width=600&height=50&lines=Inicializando+Matheus.dev...;Transformando+ideias+em+c%C3%B3digo;Estudando+e+explorando+novas+tecnologias;Desenvolvimento+web+e+mobile" alt="Typing SVG" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:242424,100:000000&height=220&section=header&text=MATHEUS.DEV&fontSize=58&fontColor=FFFFFF&fontAlignY=38&fontFamily=Orbitron&desc=DEVELOPER%20%7C%20TECH%20ENTHUSIAST&descAlignY=60&descSize=15&descColor=BDBDBD&animation=fadeIn" />
 
 <br>
 
-**💻 Estudante de TI | 🚀 Construindo meu futuro na tecnologia**
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=1000&color=FFFFFF&center=true&vCenter=true&width=650&height=55&lines=%3E+Transformando+ideias+em+c%C3%B3digo;%3E+Explorando+novas+tecnologias;%3E+Desenvolvimento+web+e+mobile;%3E+Aprendendo.+Criando.+Evoluindo.;%3E+Construindo+meu+pr%C3%B3prio+Kosmos." alt="Texto animado" />
+
+<br><br>
+
+**Estudante de TI | Desenvolvedor em formação**
+
+<img src="https://img.shields.io/badge/STATUS-EM%20DESENVOLVIMENTO-FFFFFF?style=flat-square&labelColor=171717&color=FFFFFF" />
 
 </div>
 
@@ -39,7 +43,7 @@ Tenho interesse por programação, tecnologia e desenvolvimento de soluções cr
 
 <p>
 <img src="https://skillicons.dev/icons?i=mysql&theme=dark" />
-<img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
+<img src="https://img.shields.io/badge/SQL%20Server-333333?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
 </p>
 
 **Outros conhecimentos**
@@ -72,7 +76,7 @@ Tenho interesse por programação, tecnologia e desenvolvimento de soluções cr
 Projeto em desenvolvimento, onde coloco meus conhecimentos em prática e exploro novas possibilidades na tecnologia.
 
 <a href="https://github.com/MManfrottiLs">
-<img src="https://img.shields.io/badge/MEUS%20REPOSITÓRIOS-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/EXPLORAR%20REPOSIT%C3%93RIOS-171717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 </div>
@@ -83,9 +87,9 @@ Projeto em desenvolvimento, onde coloco meus conhecimentos em prática e exploro
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=MManfrottiLs&show_icons=true&theme=tokyonight&hide_border=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=MManfrottiLs&show_icons=true&theme=dark&hide_border=true&bg_color=000000&title_color=FFFFFF&icon_color=FFFFFF&text_color=BDBDBD" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MManfrottiLs&layout=compact&theme=tokyonight&hide_border=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MManfrottiLs&layout=compact&theme=dark&hide_border=true&bg_color=000000&title_color=FFFFFF&text_color=BDBDBD" />
 
 </div>
 
@@ -96,15 +100,15 @@ Projeto em desenvolvimento, onde coloco meus conhecimentos em prática e exploro
 <div align="center">
 
 <a href="https://github.com/MManfrottiLs">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-171717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 <a href="https://www.linkedin.com/in/matheus-manfrotti-lucente-silva-5933aa453/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+<img src="https://img.shields.io/badge/LinkedIn-171717?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
 <a href="mailto:matheus.manfrottils@gmail.com">
-<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+<img src="https://img.shields.io/badge/Email-171717?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
 </div>
@@ -113,7 +117,7 @@ Projeto em desenvolvimento, onde coloco meus conhecimentos em prática e exploro
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,100:92FE9D&height=100&section=footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:242424,100:000000&height=110&section=footer" />
 
 <sub>Desenvolvido por Matheus Manfrotti • 2026</sub>
 
