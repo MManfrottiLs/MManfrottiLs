@@ -1,23 +1,25 @@
 <!-- HEADER -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:242424,100:000000&height=220&section=header&text=MATHEUS.DEV&fontSize=58&fontColor=FFFFFF&fontAlignY=38&fontFamily=Orbitron&desc=DEVELOPER%20%7C%20TECH%20ENTHUSIAST&descAlignY=60&descSize=15&descColor=BDBDBD&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:202020,100:000000&height=220&section=header&text=MLS.DEV&fontSize=65&fontColor=FFFFFF&fontAlignY=38&fontFamily=Share%20Tech%20Mono&desc=%3C%20CODE%20%2F%3E%20%E2%80%A2%20CREATE%20%E2%80%A2%20EVOLVE&descAlignY=60&descSize=15&descColor=AAAAAA&animation=fadeIn" />
 
 <br>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=1000&color=FFFFFF&center=true&vCenter=true&width=650&height=55&lines=%3E+Transformando+ideias+em+c%C3%B3digo;%3E+Explorando+novas+tecnologias;%3E+Desenvolvimento+web+e+mobile;%3E+Aprendendo.+Criando.+Evoluindo.;%3E+Construindo+meu+pr%C3%B3prio+Kosmos." alt="Texto animado" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2600&pause=900&color=FFFFFF&center=true&vCenter=true&width=650&height=55&lines=%3E+Transformando+ideias+em+c%C3%B3digo;%3E+Explorando+novas+tecnologias;%3E+Desenvolvimento+web+e+mobile;%3E+Aprendendo.+Criando.+Evoluindo.;%3E+Construindo+meu+pr%C3%B3prio+Kosmos." alt="Texto animado" />
 
 <br><br>
 
-**Estudante de TI | Desenvolvedor em formação**
+**`Estudante de TI`** &nbsp; • &nbsp; **`Developer in progress`**
 
-<img src="https://img.shields.io/badge/STATUS-EM%20DESENVOLVIMENTO-FFFFFF?style=flat-square&labelColor=171717&color=FFFFFF" />
+<br>
+
+<img src="https://img.shields.io/badge/STATUS-ONLINE-FFFFFF?style=flat-square&labelColor=171717&color=FFFFFF" />
 
 </div>
 
 ---
 
-## 👨‍💻 Sobre mim
+## `01` // Sobre mim
 
 Sou estudante do **3º ano do Ensino Médio integrado ao curso técnico em Tecnologia da Informação**, na **Escola Padre Anchieta**.
 
@@ -25,7 +27,7 @@ Tenho interesse por programação, tecnologia e desenvolvimento de soluções cr
 
 ---
 
-## 🛠️ Tecnologias e conhecimentos
+## `02` // Tech stack
 
 **Linguagens**
 
@@ -47,43 +49,44 @@ Tenho interesse por programação, tecnologia e desenvolvimento de soluções cr
 </p>
 
 **Outros conhecimentos**
+
 - Hardware e manutenção de computadores.
 - Sistemas e tecnologia da informação.
 
 ---
 
-## 📚 Atualmente estudando
+## `03` // Currently learning
 
 <div align="center">
 
-| Tecnologia | Foco |
+| TECHNOLOGY | FOCUS |
 |:---:|:---|
-| HTML5 | Estrutura de páginas web |
-| CSS3 | Estilização e interfaces |
-| JavaScript | Lógica e interatividade |
-| React Native | Desenvolvimento mobile |
+| `HTML5` | Estrutura web |
+| `CSS3` | Interfaces e estilização |
+| `JavaScript` | Lógica e interatividade |
+| `React Native` | Desenvolvimento mobile |
 
 </div>
 
 ---
 
-## 🚀 Projetos
+## `04` // Projects
 
 <div align="center">
 
-### 🌌 Kosmos
+### `> Kosmos`
 
 Projeto em desenvolvimento, onde coloco meus conhecimentos em prática e exploro novas possibilidades na tecnologia.
 
 <a href="https://github.com/MManfrottiLs">
-<img src="https://img.shields.io/badge/EXPLORAR%20REPOSIT%C3%93RIOS-171717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/%3E_Explore_repositories-171717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 </div>
 
 ---
 
-## 📊 GitHub
+## `05` // GitHub stats
 
 <div align="center">
 
@@ -95,7 +98,7 @@ Projeto em desenvolvimento, onde coloco meus conhecimentos em prática e exploro
 
 ---
 
-## 📫 Conecte-se comigo
+## `06` // Contact
 
 <div align="center">
 
@@ -111,14 +114,22 @@ Projeto em desenvolvimento, onde coloco meus conhecimentos em prática e exploro
 <img src="https://img.shields.io/badge/Email-171717?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
+<br><br>
+
+<sub>Open to opportunities in IT</sub>
+
 </div>
 
 ---
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:242424,100:000000&height=110&section=footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:202020,100:000000&height=100&section=footer" />
 
-<sub>Desenvolvido por Matheus Manfrotti • 2026</sub>
+<samp>END_OF_LINE</samp>
+
+<br>
+
+<sub>Matheus Manfrotti • 2026</sub>
 
 </div>
