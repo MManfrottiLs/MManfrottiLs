@@ -1,19 +1,40 @@
-<!-- HEADER -->
-<div align="center">
+<!-- ===================================== -->
+<!--               HEADER                  -->
+<!-- ===================================== -->
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:202020,100:000000&height=220&section=header&text=MLS.DEV&fontSize=65&fontColor=FFFFFF&fontAlignY=38&fontFamily=Share%20Tech%20Mono&desc=%3C%20CODE%20%2F%3E%20%E2%80%A2%20CREATE%20%E2%80%A2%20EVOLVE&descAlignY=60&descSize=15&descColor=AAAAAA&animation=fadeIn" />
+<div align="center">
 
 <br>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2600&pause=900&color=FFFFFF&center=true&vCenter=true&width=650&height=55&lines=%3E+Transformando+ideias+em+c%C3%B3digo;%3E+Explorando+novas+tecnologias;%3E+Desenvolvimento+web+e+mobile;%3E+Aprendendo.+Criando.+Evoluindo.;%3E+Construindo+meu+pr%C3%B3prio+Kosmos." alt="Texto animado" />
+<h1>
+  <samp> &lt; MLS.DEV /&gt; </samp>
+</h1>
+
+<p>
+  <samp> ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ </samp>
+</p>
+
+<p>
+  <samp> SOFTWARE • TECHNOLOGY • DEVELOPMENT </samp>
+</p>
+
+<br>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2800&pause=1000&color=FFFFFF&center=true&vCenter=true&width=650&height=55&lines=%3E+Transformando+ideias+em+c%C3%B3digo;%3E+Explorando+novas+tecnologias;%3E+Desenvolvimento+web+e+mobile;%3E+Aprendendo.+Criando.+Evoluindo.;%3E+Construindo+meu+pr%C3%B3prio+Kosmos." alt="Texto animado" />
 
 <br><br>
 
-**`Estudante de TI`** &nbsp; • &nbsp; **`Developer in progress`**
+<p>
+  <code>Estudante de TI</code>
+  &nbsp; • &nbsp;
+  <code>Developer in progress</code>
+</p>
 
 <br>
 
-<img src="https://img.shields.io/badge/STATUS-ONLINE-FFFFFF?style=flat-square&labelColor=171717&color=FFFFFF" />
+<img src="https://img.shields.io/badge/%3E_ STATUS-ONLINE-FFFFFF?style=flat-square&labelColor=171717&color=FFFFFF" />
+
+<br><br>
 
 </div>
 
@@ -24,6 +45,8 @@
 Sou estudante do **3º ano do Ensino Médio integrado ao curso técnico em Tecnologia da Informação**, na **Escola Padre Anchieta**.
 
 Tenho interesse por programação, tecnologia e desenvolvimento de soluções criativas. Atualmente, estou explorando o desenvolvimento web e mobile, aprimorando minhas habilidades e buscando minha primeira oportunidade profissional na área de TI.
+
+Gosto de aprender na prática, experimentar novas tecnologias e transformar ideias em projetos.
 
 ---
 
@@ -45,7 +68,7 @@ Tenho interesse por programação, tecnologia e desenvolvimento de soluções cr
 
 <p>
 <img src="https://skillicons.dev/icons?i=mysql&theme=dark" />
-<img src="https://img.shields.io/badge/SQL%20Server-333333?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
+<img src="https://img.shields.io/badge/SQL_Server-333333?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
 </p>
 
 **Outros conhecimentos**
@@ -78,6 +101,8 @@ Tenho interesse por programação, tecnologia e desenvolvimento de soluções cr
 
 Projeto em desenvolvimento, onde coloco meus conhecimentos em prática e exploro novas possibilidades na tecnologia.
 
+<br>
+
 <a href="https://github.com/MManfrottiLs">
 <img src="https://img.shields.io/badge/%3E_Explore_repositories-171717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
@@ -90,9 +115,9 @@ Projeto em desenvolvimento, onde coloco meus conhecimentos em prática e exploro
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=MManfrottiLs&show_icons=true&theme=dark&hide_border=true&bg_color=000000&title_color=FFFFFF&icon_color=FFFFFF&text_color=BDBDBD" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=MManfrottiLs&show_icons=true&theme=dark&hide_border=true&bg_color=0D1117&title_color=FFFFFF&icon_color=FFFFFF&text_color=BDBDBD" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MManfrottiLs&layout=compact&theme=dark&hide_border=true&bg_color=000000&title_color=FFFFFF&text_color=BDBDBD" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MManfrottiLs&layout=compact&theme=dark&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=BDBDBD" />
 
 </div>
 
@@ -124,11 +149,17 @@ Projeto em desenvolvimento, onde coloco meus conhecimentos em prática e exploro
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:202020,100:000000&height=100&section=footer" />
+<br>
+
+<samp>
+  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+</samp>
+
+<br><br>
 
 <samp>END_OF_LINE</samp>
 
-<br>
+<br><br>
 
 <sub>Matheus Manfrotti • 2026</sub>
 
