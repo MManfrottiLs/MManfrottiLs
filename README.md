@@ -66,25 +66,9 @@ Gosto de aprender na prática, experimentar novas tecnologias e transformar idei
 
 ---
 
-## `04` // Projects
 
-<div align="center">
 
-### `> Kosmos`
-
-Projeto em desenvolvimento, onde coloco meus conhecimentos em prática e exploro novas possibilidades na tecnologia.
-
-<br>
-
-<a href="https://github.com/MManfrottiLs">
-  <img src="https://img.shields.io/badge/%3E_Explore_repositories-171717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-</div>
-
----
-
-## `05` // GitHub stats
+## `04` // GitHub stats
 
 <div align="center">
 
